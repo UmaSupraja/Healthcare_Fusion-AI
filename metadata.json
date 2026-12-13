@@ -1,0 +1,6 @@
+{
+  "name": "Multi-Specialty Healthcare AI Assistant",
+  "description": "Intelligent multi-specialty healthcare AI assistant using Agentic RAG across 15 medical departments and 20 healthcare modules.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
