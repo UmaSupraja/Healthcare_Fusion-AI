@@ -2,6 +2,8 @@
 
 **Healthcare Fusion AI** is a Multi-Specialty Agentic Retrieval-Augmented Generation (RAG) healthcare assistant built with **Google Gemini, Pinecone, LangGraph, FastAPI, React, TypeScript, and Tailwind CSS**.
 
+### [View the live Healthcare Fusion AI](https://healthcare-fusion-frontend.onrender.com)
+
 It provides evidence-based healthcare guidance, symptom triage, precautions, specialist doctor recommendations, multilingual voice support, and laboratory report understanding across **15 medical departments** and **20 healthcare service modules**. Every answer undergoes deterministic emergency red-flag screening and safety validation, includes department/page-level clinical source references, and runs inside isolated temporary sessions with zero permanent storage of personal data.
 
 ---
