@@ -5,7 +5,7 @@ import {
   ReportAnalysisResponse,
 } from '../types/healthcare';
 
-const API_BASE = '/api';
+const API_BASE = `${(import.meta.env.VITE_API_BASE_URL || '').replace(/\/+$/, '')}/api`;
 const MAX_REPORT_BYTES = 10 * 1024 * 1024;
 const MAX_AUDIO_BYTES = 5 * 1024 * 1024;
 
