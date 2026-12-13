@@ -5,7 +5,19 @@
 It provides evidence-based healthcare guidance, symptom triage, precautions, specialist doctor recommendations, multilingual voice support, and laboratory report understanding across **15 medical departments** and **20 healthcare service modules**. Every answer undergoes deterministic emergency red-flag screening and safety validation, includes department/page-level clinical source references, and runs inside isolated temporary sessions with zero permanent storage of personal data.
 
 ---
+## Live Demo & Deployment Links
 
+| Service | Live URL |
+| :--- | :--- |
+| **Live Application (Frontend)** | [Healthcare Fusion AI](https://healthcare-fusion-frontend.onrender.com) |
+| **FastAPI Backend** | [Backend Service](https://healthcare-fusion-ai.onrender.com) |
+| **API Documentation** | [Swagger UI](https://healthcare-fusion-ai.onrender.com/docs) |
+| **Backend Health Check** | [API Health](https://healthcare-fusion-ai.onrender.com/api/health) |
+| **GitHub Repository** | [Healthcare_Fusion-AI](https://github.com/UmaSupraja/Healthcare_Fusion-AI) |
+
+The frontend is hosted on Render as a Static Site, and the FastAPI backend runs as a separate Render Web Service. No login or registration is required. This is an educational demonstration; use synthetic data only until clinical and privacy validation is completed.
+
+---
 ## Features
 
 - **Agentic RAG Orchestration:** Stateful LangGraph workflow with bounded retrieval retries and query refinement
